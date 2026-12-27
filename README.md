@@ -1,6 +1,6 @@
 # Chronicle Archive
 
-This repository collects the Chronicle charts of various topics. The charts are roughly categorized by the “Main Topic Classification” of Wikipedia. 
+This repository collects the Chronicle charts of various topics. The charts are roughly categorized by the "[Main Topic Classification](https://en.wikipedia.org/wiki/Category:Main_topic_classifications)" of Wikipedia. 
 
 ## Contribution
 
